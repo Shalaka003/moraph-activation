@@ -1,36 +1,30 @@
-# Activation checkpoint · Moraph
+# Moraph · Should the new signup flow ship?
 
-**Catch the signup win that loses paying users.** A growth PM can compare onboarding experiments with the same visitor denominator and a fixed conversion window.
+**Associate Product Manager, Freemium and Self-Serve**
 
-[Open the interactive concept](https://shalaka003.github.io/moraph-activation/) · [One-page proposal](brief.pdf) · [Product reference](https://careers.moraph.com/jobs/associate-product-manager-freemium-and-self-serve-new-york)
+In a freemium test, 100 extra signups led to four fewer upgrades. Each group started with 1,000 visitors.
 
-![Interactive preview of Activation checkpoint](preview.png)
+[Open the demo](https://shalaka003.github.io/moraph-activation/) · [One-page brief](brief.pdf) · [Product context](https://careers.moraph.com/jobs/associate-product-manager-freemium-and-self-serve-new-york)
 
-## Try both paths
+![Day 30 funnel](preview.png)
 
-Start in **Experiment 03 · 1,000 visitors**. These examples use simulated records.
+## Try each scenario
 
-| Choose | Expected behavior |
-| --- | --- |
-| Hold rollout | 600 signups produced 36 paid accounts. The baseline produced 40. Inspect the first session before expanding. |
-| Continue test | 56 paid accounts beat 40 in the comparison group. Check retention at the same maturity before rollout. |
+- **More signups** • Hold the rollout. Only half of signups finished a first task, down from 60%. Test guided onboarding.
+- **Guided task** • Keep testing. 16 more visitors paid. Size a confirmatory test and check retention before expanding.
 
-Open **Explore the model** to inspect the underlying scenarios. You can change inputs and replay the decision without affecting a real account.
+## The Ask
 
-## Design rationale
+Approve a 30-day test of guided onboarding within each acquisition channel. Growth and Billing would lead validation. Build approval stays separate.
 
-The comparison group has 1,000 visitors, 500 signups, 300 activations and 40 upgrades. The first variant wins on signup and loses on upgrades. I’d test a guided first task with free access intact. An activation means completing that task once.
+A free signup can move in the opposite direction from an upgrade. Compare mature cohorts with the same channel mix.
 
-## Pilot and rollback
+Growth assigns new visitors once. Billing confirms paid status at day 30 for everyone assigned, including drop-offs.
 
-**Primary measure** · Paid accounts per eligible visitor
+**Go / no-go** Expand only if the 95% confidence interval for paid conversion lift is above zero and refund rate stays within one point of control. Otherwise keep the original flow.
 
-Randomize new visitors within acquisition channel, wait 30 days and reconcile upgrades with Billing. Check refunds and support contacts. A 1,000 visitor floor is only a screening rule. Size the experiment before launch and require a reliable lift before shipping.
+**Outcome** Paid visitors ÷ all assigned visitors
 
-## Run locally
+At Capturely, I tested signup changes across about 50 sessions and reduced onboarding drop-off by 12%.
 
-Download the repository and open `index.html` in a browser. The preview and `sandbox.html` work without dependencies, accounts, API keys or a build step. Open the proposal from the preview to inspect the experiment design. Reload to reset local state.
-
-## Scope
-
-Independent product exploration by [Shalaka Deshpande](https://github.com/Shalaka003). The examples illustrate a hypothesis. They do not report company performance or imply an affiliation with Moraph. No production connections, transactions or live writes.
+Independent proposal by [Shalaka Deshpande](https://www.linkedin.com/in/shalaka3/). All examples and thresholds are illustrative. Open index.html locally. The [sandbox](sandbox.html) uses simulated inputs only.
